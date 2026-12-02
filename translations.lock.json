@@ -2038,7 +2038,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -2396,7 +2395,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "lang/tenacity/stable/7.0.0/fr.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -2592,7 +2593,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -2950,7 +2950,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "lang/tenacity/stable/7.0.0/it.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -3146,7 +3148,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -3504,7 +3505,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "lang/tenacity/stable/7.0.0/pl.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -3700,7 +3703,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -4058,7 +4060,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "lang/tenacity/stable/7.0.0/ru.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -4254,7 +4258,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -4612,7 +4615,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "lang/tenacity/stable/7.0.0/tr.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -4808,7 +4813,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -5166,7 +5170,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "lang/tenacity/stable/7.0.0/zh.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -5362,7 +5368,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -5720,7 +5725,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "lang/tenacity/stable/7.0.0/ja.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -5916,7 +5923,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -6274,7 +6280,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "lang/tenacity/stable/7.0.0/ar.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -6470,7 +6478,6 @@
   "module.speed.name": "c372fee9b456",
   "module.speedmine.name": "ff10df6b8a25",
   "module.spider.name": "2964c4cc2db4",
-  "module.spotify.name": "7005c0064bda",
   "module.sprint.name": "fd04788626e5",
   "module.step.name": "8e6a6cca7aae",
   "module.streamer.name": "18aa8f7f8bf6",
@@ -6828,7 +6835,9 @@
   "ui.xyz": "98ad5cec30b7",
   "ui.you_are_no_longer_friends_with_name": "b19fd18f7d73",
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
-  "ui.you_do_not_have_any_friends": "07c3f52c5e6d"
+  "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
+  "module.music.name": "6eb00b4b2614",
+  "setting.share_now_playing.name": "80b17164d60e"
  },
  "legal/de/privacy.mdx": "d4b47587c887",
  "legal/fr/privacy.mdx": "d4b47587c887",

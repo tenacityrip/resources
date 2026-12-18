@@ -2397,7 +2397,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "lang/tenacity/stable/7.0.0/fr.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -2952,7 +2961,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "lang/tenacity/stable/7.0.0/it.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -3507,7 +3525,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "lang/tenacity/stable/7.0.0/pl.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -4062,7 +4089,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "lang/tenacity/stable/7.0.0/ru.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -4617,7 +4653,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "lang/tenacity/stable/7.0.0/tr.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -5172,7 +5217,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "lang/tenacity/stable/7.0.0/zh.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -5727,7 +5781,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "lang/tenacity/stable/7.0.0/ja.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -6282,7 +6345,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "lang/tenacity/stable/7.0.0/ar.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -6837,7 +6909,16 @@
   "ui.you_are_now_friends_with_name": "7a13ff786b21",
   "ui.you_do_not_have_any_friends": "07c3f52c5e6d",
   "module.music.name": "6eb00b4b2614",
-  "setting.share_now_playing.name": "80b17164d60e"
+  "setting.share_now_playing.name": "80b17164d60e",
+  "setting.share_activity.name": "c7c85eb76791",
+  "ui.and_n_more": "827ab9506d94",
+  "ui.away": "af16c830c510",
+  "ui.in_menus": "770367a6a2a1",
+  "ui.just_now": "7ddb44d8a533",
+  "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
+  "ui.nobody_is_online": "0387eaff45fd",
+  "ui.online": "0d21bd52022c",
+  "ui.realms": "3c394250ecbc"
  },
  "legal/de/privacy.mdx": "d4b47587c887",
  "legal/fr/privacy.mdx": "d4b47587c887",

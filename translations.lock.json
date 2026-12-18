@@ -2406,7 +2406,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "lang/tenacity/stable/7.0.0/fr.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -2970,7 +2972,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "lang/tenacity/stable/7.0.0/it.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -3534,7 +3538,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "lang/tenacity/stable/7.0.0/pl.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -4098,7 +4104,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "lang/tenacity/stable/7.0.0/ru.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -4662,7 +4670,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "lang/tenacity/stable/7.0.0/tr.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -5226,7 +5236,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "lang/tenacity/stable/7.0.0/zh.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -5790,7 +5802,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "lang/tenacity/stable/7.0.0/ja.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -6354,7 +6368,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "lang/tenacity/stable/7.0.0/ar.lang": {
   "category.combat.name": "49fcf2c78b50",
@@ -6918,7 +6934,9 @@
   "ui.lists_online_network_users_and_their_activity": "1fcade39fdba",
   "ui.nobody_is_online": "0387eaff45fd",
   "ui.online": "0d21bd52022c",
-  "ui.realms": "3c394250ecbc"
+  "ui.realms": "3c394250ecbc",
+  "setting.nametag_activity.name": "9318c0b0fa29",
+  "setting.tab_activity.name": "f2b5b0c3138c"
  },
  "legal/de/privacy.mdx": "d4b47587c887",
  "legal/fr/privacy.mdx": "d4b47587c887",
